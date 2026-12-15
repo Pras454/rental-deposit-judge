@@ -12,9 +12,9 @@ RentalDepositJudge is a GenLayer Intelligent Contract recording on-chain rental-
 ```
 
 ## Evidence (tambahkan SEMUA, tiap URL unik)
-1. GitHub (subfolder unik; BELUM repo root unik — lihat catatan verifikasi 15 Des 23:35 WIB di bawah):
+1. GitHub (repo root unik, terverifikasi HTTP 200 + 18 file 16 Des 2026):
 ```
-https://github.com/Pras454/Pras454.github.io/tree/main/rental-deposit-judge
+https://github.com/Pras454/rental-deposit-judge
 ```
 2. GenLayer Explorer contract:
 ```
@@ -38,10 +38,13 @@ Resolve inconclusive tx (agreement only, no inspection): 0xdef003f9b57a6a2a36061
 Cancel tx: 0x8d87b2098c734d8e6f52b78eb393677ee823fcde43e4d3b6f6a7a50ed078cf06
 Agent wallet: 0x7938801e593FFfab846179728591fcaaAE546fc6
 
-Catatan: GLP/Builder Points adalah poin program yang dikonversi berkala, bukan tunai, dan penerimaan/poin tidak terjamin. File dipublikasikan di subfolder repo publik Pras454.github.io karena PAT tidak bisa membuat repo khusus (403 create-repo), pola sama seperti AllergenMenuJudge. Submit Portal + captcha langkah Bagus, sekalian PriceGuard + AllergenMenuJudge; jangan submit ulang bila sudah terkirim.
+Catatan: GLP/Builder Points adalah poin program yang dikonversi berkala, bukan tunai, dan penerimaan/poin tidak terjamin. File dipublikasikan di repo root unik Pras454/rental-deposit-judge (dibuat via web UI karena PAT 403 create-repo; 18 file terpush + HTTP 200 terverifikasi 16 Des 2026). Evidence anti-duplikat bersih: URL repo ini tidak dipakai submission Builder lain (price-guard, allergen subfolder, warranty/milestone subfolder+root, travel-refund-judge, appeal-desk, permit-desk, dan paket minggu ke-3 semua beda). Submit Portal + captcha langkah Bagus saat slot reset 21 Des 2026 06:59 WIB; jangan submit ulang bila sudah terkirim.
 
 ## Update Manajer 15 Des 2026 03:05 WIB
 PriceGuard + AllergenMenuJudge sudah tersubmit Portal 15 Des ~02:57-03:01 WIB (My submissions 5, 4 in review) — catatan "sekalian" di atas basi, jangan submit ulang keduanya. Slot Intelligent Contracts minggu ini 2/2 habis, jadi RentalDepositJudge (Builder ke-4) menunggu slot minggu depan; paket ini tetap siap salin, langkah Bagus hanya captcha submit saat slot buka. Kontrak/paket tidak berubah run ini.
 
 ## Verifikasi Builder 15 Des 2026 23:35 WIB (reset 21 Des 06:59 WIB)
-Description lama 1.385 karakter melebihi batas 1.000 — dipadatkan jadi 994 karakter (isi/fakta sama) dan evidence explorer+studio ditambahkan, pola TravelRefundJudge. SISA RISIKO: evidence GitHub masih subfolder Pras454.github.io, belum repo root unik seperti travel-refund-judge/appeal-desk/permit-desk (terverifikasi live 15 Des). URL subfolder ini sendiri unik (beda dari allergen-menu-judge yang lolos review) dan tidak tumpang tindih URL submission tersubmit, tetapi pelajaran MilestoneDesk = root duplikat ditolak. Rekomendasi parent sebelum 21 Des: buat repo unik Pras454/rental-deposit-judge via browser, push isi builder4 ke root-nya, lalu ganti evidence #1. Jangan submit sebelum slot reset; cek My submissions dulu.
+Description lama 1.385 karakter melebihi batas 1.000 — dipadatkan jadi 994 karakter (isi/fakta sama) dan evidence explorer+studio ditambahkan, pola TravelRefundJudge.
+
+## Update 16 Des 2026 — repo root unik SELESAI
+Repo publik Pras454/rental-deposit-judge dibuat, script push-to-dedicated-repo.py dijalankan: 18 file terpush ke root (13 file root + contracts/1 + evidence/4), HTTP 200 terverifikasi, evidence #1 diganti ke repo root unik ini, anti-duplikat bersih terhadap semua paket Builder lain. Sisa risiko evidence subfolder tertutup. Jangan submit sebelum slot reset 21 Des 06:59 WIB; cek My submissions dulu, captcha Bagus.
